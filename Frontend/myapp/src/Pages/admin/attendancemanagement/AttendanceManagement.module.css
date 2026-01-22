@@ -1,0 +1,202 @@
+/* ===== Main Layout ===== */
+.maincontainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* ===== Sidebar ===== */
+.leftcard {
+  width: 240px;
+  background-color: #1e293b;
+}
+
+/* ===== Right Section ===== */
+.formSection {
+  flex: 1;
+  padding: 20px;
+  overflow-x: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== Mark Attendance Card ===== */
+.mark {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 420px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Download Filters Card ===== */
+.downloadfilt {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Headings ===== */
+h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+/* ===== Labels ===== */
+.label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+/* ===== Select & Input ===== */
+.select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* ===== Buttons ===== */
+.markButton {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.markButton:hover {
+  background-color: #1d4ed8;
+}
+
+.downloadButton {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.downloadButton:hover {
+  background-color: #15803d;
+}
+
+/* ===== Attendance History ===== */
+.history {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Table ===== */
+.attentable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+.attentable th,
+.attentable td {
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+/* Table Head */
+.attentable thead {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.attentable th {
+  font-weight: 600;
+}
+
+/* Table Body */
+.attentable tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.attentable tr:hover {
+  background-color: #eef2ff;
+  transition: background-color 0.2s;
+}
+
+/* Attendance Status */
+.present {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.absent {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Delete Button */
+.attentable button {
+  background-color: #dc2626;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.attentable button:hover {
+  background-color: #b91c1c;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .maincontainer {
+    flex-direction: column;
+  }
+
+  .leftcard {
+    width: 100%;
+  }
+
+  .formSection {
+    padding: 12px;
+  }
+
+  .mark,
+  .downloadfilt {
+    max-width: 100%;
+  }
+
+  .attentable th,
+  .attentable td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

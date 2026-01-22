@@ -1,0 +1,181 @@
+/* ===== Main Layout ===== */
+.maincontainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* Sidebar */
+.leftcard {
+  width: 240px;
+  background-color: #1e293b;
+}
+
+/* Right Section */
+.rightcard {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Headings */
+h2, h3 {
+  color: #1f2937;
+}
+
+/* User Info */
+.userInfo {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Mark Box */
+.markBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* align-items: center; */
+  flex-wrap: wrap;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.markBox div {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ width: 20%;
+}
+
+.markBox select,
+.markBox input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.markBox button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.markBox button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Download Box */
+.downloadBox {
+  background-color: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.downloadBox input[type="date"] {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.downloadButton {
+  background-color: #16a34a;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.downloadButton:hover {
+  background-color: #15803d;
+}
+
+/* Attendance Table */
+.history {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  text-align: center;
+}
+
+.table thead {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.table tr:hover {
+  background-color: #eef2ff;
+  transition: background-color 0.2s;
+}
+
+/* Status */
+.present {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.absent {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .maincontainer {
+    flex-direction: column;
+  }
+
+  .leftcard {
+    width: 100%;
+  }
+
+  .rightcard {
+    padding: 12px;
+  }
+
+  .markBox,
+  .downloadBox {
+    flex-direction: column;
+  }
+
+  .table th,
+  .table td {
+    font-size: 12px;
+    padding: 6px;
+  }
+}

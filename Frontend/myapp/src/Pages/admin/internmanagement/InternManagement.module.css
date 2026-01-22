@@ -1,0 +1,154 @@
+/* Main Layout */
+.adminmaincontainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.adminleftcard {
+  width: 240px;
+  background-color: #1e293b;
+}
+
+.adminrightcard {
+  flex: 1;
+  padding: 24px;
+  background-color: #ffffff;
+  overflow-x: auto;
+}
+
+/* Heading */
+.adminrightcard h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+  font-size: 24px;
+}
+.tableheader{
+ margin-top: 20px;   
+}
+
+/* Form Inputs */
+.adminrightcard input,
+.adminrightcard select {
+  display: block;
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.adminrightcard input:focus,
+.adminrightcard select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Buttons */
+.markButton {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.markButton:hover {
+  background-color: #1d4ed8;
+}
+
+.cancelBtn {
+  background-color: #9ca3af;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancelBtn:hover {
+  background-color: #6b7280;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.internrow:hover {
+  background-color: #eef2ff;
+}
+
+/* Action Buttons */
+.actionButtons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.table .editBtn {
+  background-color: rgba(255, 255, 0, 0.938); /* change the background color to yellow */
+  color: black; /* text color */
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.table .editBtn:hover {
+  background-color: gold; /* slightly darker yellow on hover */
+}
+
+
+.table button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.table button:hover {
+  background-color: #b91c1c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .adminmaincontainer {
+    flex-direction: column;
+  }
+
+  .adminleftcard {
+    width: 100%;
+  }
+
+  .adminrightcard input,
+  .adminrightcard select {
+    width: 100%;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+  }
+}

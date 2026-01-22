@@ -1,0 +1,81 @@
+/* Main container */
+.usermaincontainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+}
+
+/* Left sidebar card */
+.userleftcard {
+  width: 240px;
+  background-color: #0f172a;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Right content card */
+.userrightcard {
+  margin-left: 240px;
+  padding: 24px;
+  width: calc(100% - 240px);
+}
+
+/* Page heading */
+.userrightcard h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Table header */
+.table thead {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Table body rows */
+.table tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .userleftcard {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .userrightcard {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .table {
+    font-size: 12px;
+  }
+}
